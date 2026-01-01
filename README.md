@@ -28,8 +28,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: 
-- Live Site URL:
+- Solution URL: https://github.com/tharun-32/four-card-feature
+- Live Site URL: https://four-card-grid.netlify.app/
 ## My process
 
 ### Built with
